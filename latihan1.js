@@ -25,8 +25,10 @@ for (let i = 0; i < pengunjung.length; i++) {
         pesan = "Harga tiket = " + hargaTiket;
     }
 
-    console.log("Nama Pengunjung:", namaPengunjung);
+    console.log("\nNama Pengunjung:", namaPengunjung);
     console.log("Umur:", umur, "tahun");
     console.log("Pesan:", pesan);
     
 }
+
+
